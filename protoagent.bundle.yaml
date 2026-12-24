@@ -15,12 +15,12 @@ description: >-
   them, and a copy-ready export pack. Draft-only — it holds no platform credentials and posts
   nowhere; a person publishes.
 
-verified_against: 0.115.0
+verified_against: 0.274.1
 
 plugins:
   - { id: artifact, builtin: true }                                                    # quote cards, previews, visual assets
   - { id: notes, builtin: true }                                                       # idea capture between planning sessions
-  - { id: social, url: https://github.com/protoLabsAI/social-plugin, ref: v0.5.0 }
+  - { id: social, url: https://github.com/protoLabsAI/social-plugin, ref: v0.5.1 }
 
 # Suggested turn-on list — applied automatically on the archetype/setup paths,
 # a suggestion on raw `plugin install` (ADR 0040).
@@ -39,8 +39,8 @@ enabled: [artifact, notes, social]
 #     need by default.
 
 # Presents this bundle as a starter agent type in the new-agent picker (ADR 0042).
-# The protoAgent catalog also carries a `social-marketing` row pointing here — the
-# picker dedupes by bundle URL.
+# protoAgent's built-in catalog has no row for this bundle, so it shows up in the
+# picker only after you install it.
 archetype:
   label: Social Marketing
   icon: Megaphone

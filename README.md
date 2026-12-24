@@ -7,8 +7,8 @@
 # social-archetype
 
 The plugin bundle behind [protoAgent](https://github.com/protoLabsAI/protoAgent)'s
-**Social Marketing archetype** — pick "Social Marketing" in the setup wizard or the
-new-agent picker and this is what gets installed.
+**Social Marketing archetype**. protoAgent's built-in picker no longer lists it. Install it from
+this repo's URL, as below, and it then appears in the new-agent picker.
 
 An agent that owns organic social: it holds the brand's voice, plans a balanced
 calendar, drafts native to each platform, catches its own mistakes, and hands you a
@@ -18,7 +18,7 @@ pack you publish in ten minutes.
 
 | Member | Ships | Why it's here |
 |---|---|---|
-| `social` | [social-plugin](https://github.com/protoLabsAI/social-plugin) | The brand kit, the platform specs, the content queue, the linter, the export pack, a writer + editor + researcher crew, and five skills |
+| `social` | [social-plugin](https://github.com/protoLabsAI/social-plugin) | The brand kit, the platform specs, the content queue, the linter, the export pack, writer, editor, researcher and deslop subagents, and nine skills |
 | `artifact` | builtin | Quote cards, previews, and the visual assets a post needs |
 | `notes` | builtin | Idea capture between planning sessions |
 
@@ -36,7 +36,8 @@ changes. Until then: export CSV into whatever scheduler you already pay for.
 
 ## Install
 
-Pick **Social Marketing** in the protoAgent setup wizard / new-agent picker, or:
+Needs protoAgent 0.231.0 or later. In a protoAgent checkout
+(or in the console: **Settings → Plugins → Install from URL**):
 
 ```
 python -m server plugin install https://github.com/protoLabsAI/social-archetype
