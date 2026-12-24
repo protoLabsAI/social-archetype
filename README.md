@@ -36,7 +36,7 @@ changes. Until then: export CSV into whatever scheduler you already pay for.
 
 ## Install
 
-Needs protoAgent 0.231.0 or later for the newest `social` release. In a protoAgent checkout
+Needs protoAgent 0.231.0 or later. In a protoAgent checkout
 (or in the console: **Settings → Plugins → Install from URL**):
 
 ```
