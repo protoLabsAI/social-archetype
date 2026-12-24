@@ -39,8 +39,8 @@ enabled: [artifact, notes, social]
 #     need by default.
 
 # Presents this bundle as a starter agent type in the new-agent picker (ADR 0042).
-# The protoAgent catalog also carries a `social-marketing` row pointing here — the
-# picker dedupes by bundle URL.
+# protoAgent's built-in catalog has no row for this bundle, so it shows up in the
+# picker only after you install it.
 archetype:
   label: Social Marketing
   icon: Megaphone
